@@ -1,0 +1,13 @@
+# Build and executable files
+build/
+dist/
+*.exe
+
+# Local data and documentation
+*.gpx
+*.csv
+*.docx
+Report-*.txt
+
+# VS Code settings
+.vscode/
